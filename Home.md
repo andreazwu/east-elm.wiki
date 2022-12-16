@@ -2,8 +2,8 @@
 
 ### **Features**: 
 * Products CRUD 
-* Cart & Orders CRUD
 * Reviews CRUD
+* Cart & Orders CRUD
 * Search & Sort
 * ----- (future features) -----
 * Favorites
