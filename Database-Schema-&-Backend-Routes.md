@@ -66,6 +66,8 @@
 * Empty the current user's shopping cart
 * Automatically empties cart when a new order is created (POST /api/orders + DELETE /api/cart-items)
 
+----
+
 `GET /api/orders`
 * Return all orders placed by the current user
 
