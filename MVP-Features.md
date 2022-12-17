@@ -37,6 +37,9 @@
 
 * Logged in users can add and remove products to their "favorite" list.
 
-## 7. AWS - upload image
+## 7. AWS 
+
+* Logged in users can upload images to their product listing.
+* The images will be hosted by AWS S3.
 
 ## 8. Profile page
