@@ -9,6 +9,7 @@
 * Favorites
 * AWS upload image
 * Category
+* Profile Page
 * Messaging
 * "Items you might like"
 
