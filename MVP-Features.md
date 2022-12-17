@@ -31,6 +31,8 @@
 * All users can search for products by entering keywords in the search bar.
 * All users can sort the product listing by price or release time.
 
+----
+
 (---features to be implemented later---)
 
 ## 6. Favorite 
