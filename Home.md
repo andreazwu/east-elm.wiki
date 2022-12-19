@@ -1,6 +1,6 @@
 <img src="https://user-images.githubusercontent.com/17817050/208506888-470b7e57-45e7-48cb-bd4a-d1186544761d.jpg" width=300px></img>
 
-## East Elm - A West Elm Clone (eCommerce site)
+## East Elm - A West Elm Clone
 
 ### **Features**: 
 * Products CRUD 
