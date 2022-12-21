@@ -25,6 +25,9 @@
 `GET /api/products/:id`
 * Returns the product details of one product by product ID
 
+`GET /api/products/current`
+* Returns all products listed by the current user
+
 `POST /api/products`
 * List a new product
 
