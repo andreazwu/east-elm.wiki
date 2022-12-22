@@ -45,6 +45,9 @@
 `POST /api/products/:id/reviews`
 * Add a new review for a specific product
 
+`GET /api/reviews/current`
+* Returns all reviews written by the current user
+
 `PUT /api/reviews/:id`
 * Edit a review written by the current user
 
